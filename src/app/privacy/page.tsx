@@ -27,7 +27,7 @@ export default function PrivacyPage() {
 
         <h2 className="text-lg font-bold text-gray-900 font-['Outfit']">3. Data Security</h2>
         <p>
-          We implement standard encryption and access controls to keep your personal data secure. If you have questions about your stored data, feel free to contact us at support@azipstore.lk.
+          We implement standard encryption and access controls to keep your personal data secure. If you have questions about your stored data, feel free to contact us at support@azip.lk.
         </p>
       </div>
     </StoreShell>

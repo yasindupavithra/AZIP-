@@ -282,8 +282,8 @@ export default function Footer() {
                     <Mail size={13} />
                   </div>
                   <div>
-                    <a href="mailto:info@azipstore.lk" className="text-white font-medium hover:text-sky-300 transition-colors">
-                      info@azipstore.lk
+                    <a href="mailto:info@azip.lk" className="text-white font-medium hover:text-sky-300 transition-colors">
+                      info@azip.lk
                     </a>
                   </div>
                 </div>

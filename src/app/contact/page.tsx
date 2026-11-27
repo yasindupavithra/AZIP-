@@ -87,7 +87,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-0.5">Email Support</h3>
-                  <p className="text-sm font-semibold text-gray-900">support@azipstore.lk</p>
+                  <p className="text-sm font-semibold text-gray-900">support@azip.lk</p>
                 </div>
               </div>
 
